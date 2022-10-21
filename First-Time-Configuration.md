@@ -6,7 +6,8 @@ Unzip and place the folder somewhere on your system.
 
 Open the config.properties file with a text editor
 
-Then do the following things IF YOU ONLY HAVE IKEA DEVICES: 
+# ONLY Ikea devices steps
+Follow this if you ONLY HAVE IKEA DEVICES:
 - Change the ikea.gatewayIP to the IP of your Tradfri Gateway (Eg: 192.168.1.100)
 - Change the ikea.gatewaySecurityCode to to security code of your Tradfri Gateway (this security code can be found on the bottom of the Tradfri Gateway)
 - Change the disableGovee to "true" (without quotes)
@@ -28,6 +29,9 @@ If your light supports multicolor you put it at ikea.colorLights if it doesn't s
 If this is all done, you could change the F1MV URLs if you don't have the Live-Timing running on the same computer.
 
 After done configurating, double click start.bat and the fun can begin!
+
+# ONLY Govee devices steps
+Follow this if YOU ONLY HAVE GOVEE DEVICES!
 
 - Change the govee.goveeAPIKey to your Govee Developer API Key (To get an API key you need to install the 'Govee Home' app on your mobile and go to the user tab, click on the gear icon in the top right and click "Apply for API key". Usually you get your key within seconds by mail.
 
