@@ -6,5 +6,5 @@
 - Click the blue send button.
 - At the right side, you wil get an output, look for "device": "MAC_ADRESS_HERE"
 - Copy the MAC address and open config.properties
-- Change GoveeDeviceMAC to the MAC address copied. (Eg: 5F:8E:D1:22:75:30)
+- Change govee.goveeDeviceMAC to the MAC address copied. (Eg: 5F:8E:D1:22:75:30)
 - Save and close the file
