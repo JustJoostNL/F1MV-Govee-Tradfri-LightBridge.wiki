@@ -37,6 +37,8 @@ After done configurating, double click start.bat and the fun can begin!
 # ONLY Govee devices steps
 Follow this if YOU ONLY HAVE GOVEE DEVICES!
 
+(At the moment there is only support for 1 Govee device)
+
 Open the config.properties file with a text editor
 
 - Change ikea.disableIkea to "true" (without quotes)
