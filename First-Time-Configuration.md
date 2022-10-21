@@ -22,7 +22,7 @@ Then open start-getids.bat and it will output all your device IDs with a name, s
 
 Then, close the terminal if not already done.
 
-Open config.properties and full in your IDs at the ikea.colorLights and ikea.nonColorLights
+Open config.properties and full in your IDs at the ikea.colorLights and ikea.nonColorLights (seperate by a comma if you have multiple)
 
 If your light supports multicolor you put it at ikea.colorLights if it doesn't support multicolor put it at ikea.nonColorLights (if you dont know if the light supports multicolor or not, open the Ikea homesmart app on your mobile, and click on the color select icon and see if there are colors, so not only warm-white colors.
 
