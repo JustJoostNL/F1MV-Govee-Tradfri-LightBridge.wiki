@@ -1,8 +1,9 @@
 # How to get Govee Device MAC
 
-- Open this link: https://reqbin.com/esda6de0
+- Open this link: https://reqbin.com/
+- Where you see the url input field, paste this: https://developer-api.govee.com/v1/devices/
 - Click on "Headers"
-- Where you see "key-here" put your Govee Developer API Key in there (make sure there is a space between "GOVEE-API-KEY:" and the key)
+- TYPE "GOVEE-API-KEY: "YOURKEY" (all without quotes) (make sure there is a space after the : )
 - Click the blue send button.
 - At the right side, you wil get an output, look for "device": "MAC_ADRESS_HERE"
 - Copy the MAC address and open config.properties
