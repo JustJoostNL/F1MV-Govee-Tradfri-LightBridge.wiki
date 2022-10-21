@@ -1,4 +1,4 @@
-# First time configuration
+# Downloading
 
 Download the latest release from the GitHub [releases page](https://github.com/koningcool/F1MV-Govee-Tradfri-LightBridge/releases)
 
@@ -26,12 +26,23 @@ Open config.properties and full in your IDs at the ikea.colorLights and ikea.non
 
 If your light supports multicolor you put it at ikea.colorLights if it doesn't support multicolor put it at ikea.nonColorLights (if you dont know if the light supports multicolor or not, open the Ikea homesmart app on your mobile, and click on the color select icon and see if there are colors, so not only warm-white colors.
 
-If this is all done, you could change the F1MV URLs if you don't have the Live-Timing running on the same computer.
+If you only have multicolor lights change ikea.nonColorLights to "000" (without quotes)
+
+If you only have non multicolor lights change ikea.colorLights to "000" (without quotes)
+
+If this is all done, you could change the F1MV URLs if you don't have the Live-Timing running on the same computer as this integration.
 
 After done configurating, double click start.bat and the fun can begin!
 
 # ONLY Govee devices steps
 Follow this if YOU ONLY HAVE GOVEE DEVICES!
 
-- Change the govee.goveeAPIKey to your Govee Developer API Key (To get an API key you need to install the 'Govee Home' app on your mobile and go to the user tab, click on the gear icon in the top right and click "Apply for API key". Usually you get your key within seconds by mail.
+Open the config.properties file with a text editor
+
+- Change ikea.disableIkea to "true" (without quotes)
+- Change ikea.colorLights and ikea.nonColorLights both to "000" (without quotes)
+
+- Change the govee.goveeAPIKey to your Govee Developer API Key (To get an API key you need to install the 'Govee Home' app on your mobile and go to the user tab, click on the gear icon in the top right and click "Apply for API key". Usually, you get your key within seconds by mail.
+- Change the govee.goveeDeviceModel to your Govee Device model. (You can find your device model in the 'Govee Home' app on your mobile, click on your device, click the gear icon in the top right, and look for "Product Model") (Eg: H619A)
+- Change the govee.goveeDeviceMAC to the device MAC. You can get this MAC Adress follow these steps
 
