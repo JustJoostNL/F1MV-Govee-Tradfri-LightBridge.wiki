@@ -10,7 +10,7 @@ Open the config.properties file with a text editor
 Follow this if you ONLY HAVE IKEA DEVICES:
 - Change the ikea.gatewayIP to the IP of your Tradfri Gateway (Eg: 192.168.1.100)
 - Change the ikea.gatewaySecurityCode to to security code of your Tradfri Gateway (this security code can be found on the bottom of the Tradfri Gateway)
-- Change the disableGovee to "true" (without quotes)
+- Change the govee.disableGovee to "true" (without quotes)
 
 Save and close the file and double click start.bat, now it will gather these things automatically:
 - ikea.gatewayIdentity
@@ -24,7 +24,7 @@ Then, close the terminal if not already done.
 
 Open config.properties and full in your IDs at the ikea.colorLights and ikea.nonColorLights (seperate by a comma if you have multiple)
 
-If your light supports multicolor you put it at ikea.colorLights if it doesn't support multicolor put it at ikea.nonColorLights (if you dont know if the light supports multicolor or not, open the Ikea homesmart app on your mobile, and click on the color select icon and see if there are colors, so not only warm-white colors.
+If your light supports multicolor put it at ikea.colorLights if it doesn't support multicolor put it at ikea.nonColorLights (if you dont know if the light supports multicolor or not, open the Ikea homesmart app on your mobile, and click on the color select icon and see if there are colors, so not only warm-white colors.
 
 If you only have multicolor lights change ikea.nonColorLights to "000" (without quotes)
 
