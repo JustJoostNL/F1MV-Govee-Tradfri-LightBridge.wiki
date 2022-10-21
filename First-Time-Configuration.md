@@ -44,5 +44,5 @@ Open the config.properties file with a text editor
 
 - Change the govee.goveeAPIKey to your Govee Developer API Key (To get an API key you need to install the 'Govee Home' app on your mobile and go to the user tab, click on the gear icon in the top right and click "Apply for API key". Usually, you get your key within seconds by mail.
 - Change the govee.goveeDeviceModel to your Govee Device model. (You can find your device model in the 'Govee Home' app on your mobile, click on your device, click the gear icon in the top right, and look for "Product Model") (Eg: H619A)
-- Change the govee.goveeDeviceMAC to the device MAC. You can get this MAC Adress follow these steps
+- Change the govee.goveeDeviceMAC to the device MAC. You can get this MAC Adress follow the steps [here](https://github.com/koningcool/F1MV-Govee-Tradfri-LightBridge/wiki/Get-Govee-device-MAC).
 
